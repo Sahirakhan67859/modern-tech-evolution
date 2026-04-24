@@ -1,0 +1,84 @@
+:root {
+    --bg-color: #e0e5ec;
+    --text-color: #333;
+    --card-bg: #e0e5ec;
+    --shadow-1: 20px 20px 60px #bec3c9;
+    --shadow-2: -20px -20px 60px #ffffff;
+}
+
+[data-theme="dark"] {
+    --bg-color: #1a1a1a;
+    --text-color: #f0f0f0;
+    --card-bg: #1a1a1a;
+    --shadow-1: 10px 10px 30px #000000;
+    --shadow-2: -5px -5px 15px #333333;
+}
+
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+.profile-card {
+    background: var(--card-bg);
+    box-shadow: var(--shadow-1), var(--shadow-2);
+}
+body {
+    background-color: #e0e5ec; 
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+
+.profile-card {
+    background: #e0e5ec;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 20px 20px 60px #bec3c9, -20px -20px 60px #ffffff;
+    text-align: center;
+    transition: transform 0.3s ease; 
+}
+
+
+.profile-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 10px 10px 30px #bec3c9;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background: #764ba2;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0px); }
+}
+
+
+.profile-card {
+    animation: float 4s ease-in-out infinite; 
+}
+
+#magicBtn {
+    box-shadow: 0 0 10px rgba(118, 75, 162, 0.5);
+    transition: 0.3s;
+}
+
+#magicBtn:hover {
+    box-shadow: 0 0 20px rgba(118, 75, 162, 1);
+    letter-spacing: 2px; 
+}
